@@ -1,37 +1,37 @@
 # Josafá Junior
 
-**IT Support & Infrastructure Analyst | Cybersecurity Student | Red Team in Training**
+**Analista de Suporte e Infraestrutura de TI | Estudante de Cibersegurança | Red Team em Formação**
 
-IT professional with experience in technical support, infrastructure and computer maintenance, building practical skills in offensive security through hands-on study and controlled lab exercises.
+Profissional de TI com experiência em suporte técnico, infraestrutura e manutenção de computadores e notebooks. Atualmente, estou direcionando minha carreira para a cibersegurança ofensiva, com foco em estudos práticos, fundamentos técnicos e exercícios em ambientes controlados.
 
-## Current focus
+## Áreas de estudo
 
-- Networking and Linux fundamentals
-- Windows Server, Active Directory and Group Policy
-- Web application security and vulnerability assessment
-- Penetration testing methodology and technical reporting
-- Python, Bash and PowerShell for security automation
+- Redes de computadores e fundamentos de Linux
+- Windows Server, Active Directory e políticas de grupo (GPO)
+- Segurança de aplicações web e análise de vulnerabilidades
+- Metodologias de testes de intrusão (pentest) e relatórios técnicos
+- Automação de segurança com Python, Bash e PowerShell
 
-## Home lab
+## Laboratório de cibersegurança
 
-| Environment | Purpose |
+| Ambiente | Finalidade |
 | --- | --- |
-| VMware Workstation Pro | Isolated virtual security lab |
-| Kali Linux | Security testing and Linux practice |
-| Ubuntu Server | Linux administration and hardening |
-| Windows Server 2022 | Active Directory, DNS and Windows security |
+| VMware Workstation Pro | Laboratório virtual isolado |
+| Kali Linux | Estudos e testes de segurança |
+| Ubuntu Server | Administração Linux e hardening |
+| Windows Server 2022 | Active Directory, DNS e segurança Windows |
 
-## Learning journey
+## Jornada de aprendizado
 
-- Build and maintain a realistic, isolated enterprise lab.
-- Practice in authorized training environments such as Hack The Box, TryHackMe and VulnHub.
-- Document lab exercises, automation scripts and sanitized technical reports.
-- Develop a strong foundation in both offensive and defensive security.
+- Construir e manter um laboratório corporativo simulado e isolado.
+- Praticar em ambientes de treinamento autorizados, como Hack The Box, TryHackMe e VulnHub.
+- Documentar exercícios, automações e relatórios técnicos sem informações sensíveis.
+- Desenvolver uma base sólida em segurança ofensiva e defensiva.
 
-## Portfolio
+## Portfólio
 
-This profile documents my ongoing cybersecurity studies and practical projects. Repositories and write-ups will be published as exercises are completed and reviewed.
+Este perfil registra minha evolução profissional em cibersegurança. Os projetos, anotações e relatórios serão publicados conforme os estudos avançarem e os conteúdos forem revisados.
 
 ---
 
-**Ethical practice:** Security testing is restricted to isolated labs or explicitly authorized scopes. Credentials, sensitive information and institutional data are not published.
+**Ética e responsabilidade:** Os testes de segurança são restritos a laboratórios isolados ou escopos expressamente autorizados. Credenciais, informações sensíveis e dados institucionais não são publicados.
