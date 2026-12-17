@@ -2,7 +2,7 @@
 
 **Analista de Suporte e Infraestrutura de TI | Estudante de Cibersegurança | Red Team em Formação**
 
-Profissional de TI com experiência em suporte técnico, infraestrutura e manutenção de computadores e notebooks. Atualmente, estou direcionando minha carreira para a cibersegurança ofensiva, com foco em estudos práticos, fundamentos técnicos e exercícios em ambientes controlados.
+Profissional de TI com experiência em suporte técnico, infraestrutura e manutenção de computadores e notebooks. Atualmente, estou direcionando minha carreira para a cibersegurança ofensiva, com foco em fundamentos técnicos, estudos práticos e exercícios em ambientes controlados.
 
 ## Áreas de estudo
 
@@ -16,21 +16,21 @@ Profissional de TI com experiência em suporte técnico, infraestrutura e manute
 
 | Ambiente | Finalidade |
 | --- | --- |
-| VMware Workstation Pro | Laboratório virtual isolado |
+| VMware Workstation Pro | Virtualização e isolamento de ambientes |
 | Kali Linux | Estudos e testes de segurança |
-| Ubuntu Server | Administração Linux e hardening |
-| Windows Server 2022 | Active Directory, DNS e segurança Windows |
+| Ubuntu Server | Administração Linux e reforço de segurança (hardening) |
+| Windows Server 2022 | Active Directory, DNS e segurança do Windows |
 
-## Jornada de aprendizado
+## Objetivos de formação
 
 - Construir e manter um laboratório corporativo simulado e isolado.
 - Praticar em ambientes de treinamento autorizados, como Hack The Box, TryHackMe e VulnHub.
-- Documentar exercícios, automações e relatórios técnicos sem informações sensíveis.
+- Documentar exercícios práticos, automações, evidências técnicas e recomendações de correção.
 - Desenvolver uma base sólida em segurança ofensiva e defensiva.
 
 ## Portfólio
 
-Este perfil registra minha evolução profissional em cibersegurança. Os projetos, anotações e relatórios serão publicados conforme os estudos avançarem e os conteúdos forem revisados.
+Este perfil registra minha evolução profissional em cibersegurança. Os projetos, anotações e relatórios técnicos serão publicados conforme os estudos avançarem e os conteúdos forem revisados.
 
 ---
 
